@@ -611,3 +611,6 @@ Original visual design and dot-scaling formulas adapted from
 [`nhz-io/ccusage-plot`](https://github.com/nhz-io/ccusage-plot),
 licensed MIT © 2026 Kumarajiva — see
 [upstream LICENSE](https://github.com/nhz-io/ccusage-plot/blob/main/LICENSE).
+## Operator note: Page Performance card
+
+The Page Performance card only appears when timing is enabled. Set `CLAUDIT_TIMING=1` in the environment (for example in your compose file or `.env`) and restart the service. Without it, no timing data is recorded and the card is not shown to anyone, including administrators.
